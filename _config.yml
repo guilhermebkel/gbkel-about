@@ -1,5 +1,4 @@
 description: "All info about me, my projects, skills, education, experiences and certifications."
-google_analytics: "386331700"
 plugins:
   - jekyll-relative-links
   - jekyll-github-metadata
@@ -15,7 +14,6 @@ search_enabled: false
 aux_links:
   "gbkel-about on GitHub":
     - "//github.com/guilhermebkel/gbkel-about"
-ga_tracking: "386331700"
 exclude:
   - README.md
 footer_content: "A lot of info about <a href=\"https://github.com/guilhermebkel\">Guilherme Mota Bromonschenkel Lima.</a>"
